@@ -5,3 +5,5 @@ Welcome to the test wiki!
 
 ***
 1. *  
+1. おう
+2. あ＾～
