@@ -4,4 +4,4 @@ Welcome to the test wiki!
 1. 成し遂げたぜ
 
 ***
-2.*  
+1. *  
